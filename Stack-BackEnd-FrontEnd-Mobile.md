@@ -2,11 +2,15 @@
 
 ## 1.1. Back-end core = node.js + koa.js + TypeScript
 
+@arezvov (https://t.me/arezvov) 1. в более менее крупных проектах у нас TS. В реакте tsx файлы
+
 @kozzlov (https://t.me/kozzlov) 1. express vs koa вопрос давно решен в пользу koa самими разработчиками express. 2.  В общем и целом TS это не самое важное, и  это было чисто идеей, так как упрощает жизнь.
 
 @yabeshan (https://t.me/yabeshan) 1. предлагаю добавить реакт (облегчит саппорт внутри команды и в будущем серверный рендеринг) 2. минусы ТС увеличит порог входа для стажеров (2-3дн) и плохо дружит с реактом
 
 ## 1.2. Back-end DB = mongoDB + mongoose
+
+@arezvov (https://t.me/arezvov) 1. не знаю как тс с монгузом дружат, стоит поисследовать
 
 @kozzlov (https://t.me/kozzlov) 1. монго была выбрана, без представления о специфике хранимых данных, 2. есть крутая orientDB, в ней разные типы БД
 
@@ -20,7 +24,9 @@
 
 # 2. Front-end
 
-## 1.1. Front-end core = React + Redux
+## 1.1. Front-end core = React + Redux + TypeScript
+
+@arezvov (https://t.me/arezvov) 1. в более менее крупных проектах у нас TS. В реакте tsx файлы
 
 ## 1.2. Front-end DB = 
 
@@ -32,7 +38,9 @@
 
 # 2. Mobile
 
-## 1.1. Mobile core = ReactNative + Redux + Expo
+## 1.1. Mobile core = ReactNative + Redux + Expo + TypeScript
+
+@arezvov (https://t.me/arezvov) 1. в более менее крупных проектах у нас TS. В реакте tsx файлы
 
 ## 1.2. Mobile DB = 
 
