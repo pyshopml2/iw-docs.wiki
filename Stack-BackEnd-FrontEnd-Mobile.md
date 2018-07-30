@@ -18,7 +18,9 @@
 
 @SergKonoval (https://t.me/SergKonoval) 1. предлагаю использовать Oracle
 
-## 1.3. Back-end API = GraphQL
+## 1.3. Back-end API = APOLLO + GraphQL
+
+@dschipunov (https://t.me/dschipunov) 1. предлагаю использовать APOLLO
 
 ***
 
