@@ -1,3 +1,7 @@
+[https://docs.google.com/spreadsheets/d/1eyCLzx5KIXacb9chjApM9yLb_dAdjIcO3PA3SapOTxM/edit?usp=sharing](Ограничение доступа по ролям)
+
+[Техническое задание](https://docs.google.com/document/d/1-FLG8VP4FlW2xBhWdZVks49N633WLCZI4Y7Ckp2Xuvc/edit?usp=sharing)
+
 [MVP icoWorld](https://docs.google.com/document/d/1K2rE397pvj4nO53sxt3G-dpfIz8O7bJFPmNxwgvyyw8/edit?usp=sharing)
 
 Канва бизнес модели проекта: [Model canvas icoWorld](https://docs.google.com/spreadsheets/d/1MbA1V4VRIJA-nx02ETQSqAbzHgbu7ObUSiZdHxPDxk8/edit?usp=sharing)
